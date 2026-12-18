@@ -25,10 +25,18 @@ def main():
 
         keys = pygame.key.get_pressed()
 
-        if keys[pygame.K_q]:
+        if keys[pygame.K_w]:
+            player_pos.y = player_pos.y * 0.99
+        if keys[pygame.K_s]:
+            player_pos.y = player_pos.y * 1.01
+        if keys[pygame.K_d]:
             player_pos.x = player_pos.x * 1.01
+        if keys[pygame.K_a]:
+            player_pos.x = player_pos.x * 0.99
         if keys[pygame.K_ESCAPE]:
             running = False
+
+        #APPLY GRAVITY
 
         pygame.display.flip()
 
