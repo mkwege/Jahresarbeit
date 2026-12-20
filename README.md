@@ -1,3 +1,5 @@
 # Jahresarbeit
 
-Jahresarbeit: WIP Name - Programmieren mit Mathe
+### Programmieren mit Mathe
+
+Praktischer Teil ist mit Kommentaren im code dokumentiert.
