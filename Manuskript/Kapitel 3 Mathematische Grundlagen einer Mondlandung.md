@@ -40,7 +40,7 @@ FG=m⋅g
 Dabei steht FG für die Gravitationskraft, m für die Masse des Körpers und g für die Fallbeschleunigung.
 Bei einer Mondlandung wirkt die Gravitation ständig auf die Mondlandefähre. Ohne den Einsatz der Triebwerke würde sie dadurch immer weiter beschleunigt werden und schließlich mit hoher Geschwindigkeit auf der Mondoberfläche aufprallen.
 Der Computer musste deshalb die Gravitationsbeschleunigung bei seinen Berechnungen berücksichtigen. Zusammen mit der Beschleunigung durch die Triebwerke konnte daraus die tatsächliche Bewegung der Mondlandefähre bestimmt werden.
-Im Vergleich zur Erde ist die geringere Gravitation auf dem Mond ein Vorteil, da weniger Kraft benötigt wird, um die Bewegung der Landefähre zu beeinflussen. Trotzdem ist eine genaue Steuerung notwendig, um eine sichere Landung zu gewährleisten.
+Im Vergleich zur Erde ist die geringere Gravitation auf dem Mond ein Vorteil, da weniger Kraft benötigt wird, um die Bewegung der Landefähre zu beeinflussen.
 ##### Bewegungsgleichungen
 Um die Bewegung der Mondlandefähre mathematisch beschreiben zu können, müssen Geschwindigkeit, Beschleunigung und Position miteinander in Verbindung gebracht werden. Dafür werden sogenannte Bewegungsgleichungen verwendet.
 Die Position eines Objekts verändert sich abhängig von seiner Geschwindigkeit. Gleichzeitig wird die Geschwindigkeit durch die wirkende Beschleunigung beeinflusst.
@@ -71,4 +71,3 @@ sneu=salt+valt⋅Δt
 Dabei bezeichnet Δt die Länge eines einzelnen Zeitschritts.
 Je kleiner die Zeitschritte gewählt werden, desto genauer kann die tatsächliche Bewegung angenähert werden. Allerdings steigt dadurch auch die Anzahl der notwendigen Berechnungen.
 Das Euler-Verfahren eignet sich besonders gut für eine vereinfachte Simulation einer Mondlandung, da es leicht zu verstehen und mit einer Programmiersprache wie Python umzusetzen ist.
-Auch in meiner eigenen Mondlandungssimulation wird dieses Verfahren verwendet. Dabei werden in jedem Simulationsschritt die Geschwindigkeit und die Position der Mondlandefähre anhand der aktuellen Beschleunigung neu berechnet. Dadurch kann die Bewegung während des Landeanflugs realistisch dargestellt werden.
